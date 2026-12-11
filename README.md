@@ -4,9 +4,9 @@
 &#x20; \<img src="assets/banner.png" width="100%" alt="Data Engineering and AI banner"/>
 </p>
 
-<h1 align="center">Hi, I'm Bakhtiyorjon\</h1>
+<h1 align="center">Hi, I'm Bakhtiyorjon</h1>
 
-<h3 align="center">Data Engineer · Big Data · Artificial Intelligence\</h3>
+<h3 align="center">Data Engineer · Big Data · Artificial Intelligence</h3>
 
 <p align="center">   MSc Artificial Intelligence graduate | Databricks Certified Data Engineer Professional </p>
 
