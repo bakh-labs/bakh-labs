@@ -1,14 +1,14 @@
 # bakh-labs | Data Engineering & AI
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="assets/banner.png" width="100%" alt="Data Engineering and AI banner"/>
-\</p>
+</p>
 
-\<h1 align="center">Hi, I'm Bakhtiyorjon\</h1>
+<h1 align="center">Hi, I'm Bakhtiyorjon\</h1>
 
-\<h3 align="center">Data Engineer · Big Data · Artificial Intelligence\</h3>
+<h3 align="center">Data Engineer · Big Data · Artificial Intelligence\</h3>
 
-\<p align="center">   MSc Artificial Intelligence graduate | Databricks Certified Data Engineer Professional \</p>
+<p align="center">   MSc Artificial Intelligence graduate | Databricks Certified Data Engineer Professional </p>
 
 ---
 
@@ -79,10 +79,11 @@ Tashkent University of Information Technologies, Fergana Branch | 2021
 
 ## Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/b-mullajonov/](https://www.linkedin.com/in/b-mullajonov/)">     LinkedIn   \</a>   \&nbsp; · \&nbsp;   \<a href="[https://github.com/bakh-labs](https://github.com/bakh-labs)">     GitHub   \</a> \</p>
+<p align="left">   \<a href="[https://www.linkedin.com/in/b-mullajonov/](https://www.linkedin.com/in/b-mullajonov/)">     LinkedIn   \</a>   \&nbsp; · \&nbsp;  
+<a href="[https://github.com/bakh-labs](https://github.com/bakh-labs)">     GitHub   </a> </p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building data solutions. Exploring AI. Learning by doing.\</i>
-\</p>
+<p align="center">
+&#x20; <i>Building data solutions. Exploring AI. Learning by doing.</i>
+</p>
