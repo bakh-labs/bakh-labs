@@ -2,6 +2,10 @@
 
 Data Engineer | Big Data | Artificial Intelligence
 
+<h1 align="center">Hi, I'm Bakhtiyorjon</h1>
+
+<h3 align="center">Data Engineer · Big Data · Artificial Intelligence</h3>
+
 ## About Me
 
 I'm a Data Engineering and AI enthusiast with an MSc in Artificial Intelligence from the University of East London.
