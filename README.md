@@ -1,7 +1,7 @@
-# bakh-labs | Data Engineering & AI
+bakh-labs | Data Engineering & AI
 
 <p align="center">
-&#x20; <img src="assets/banner.png" width="100%" alt="Data Engineering and AI banner"/>
+  <img src="assets/banner.png" width="100%" alt="Data Engineering and AI banner"/>
 </p>
 
 <h1 align="center">Hi, I'm Bakhtiyorjon</h1>
