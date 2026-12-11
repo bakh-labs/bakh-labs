@@ -79,11 +79,8 @@ Tashkent University of Information Technologies, Fergana Branch | 2021
 
 ## Connect
 
-<p align="left">   <a href="[https://www.linkedin.com/in/b-mullajonov/](https://www.linkedin.com/in/b-mullajonov/)">     LinkedIn   </a>   \&nbsp; · \&nbsp;  
-<a href="[https://github.com/bakh-labs](https://github.com/bakh-labs)">     GitHub   </a> </p>
-
----
+<p align="left">   <a href="https://www.linkedin.com/in/b-mullajonov/">     LinkedIn   </a>   &nbsp; · &nbsp;   <a href="https://github.com/bakh-labs">     GitHub   </a> </p>
 
 <p align="center">
-&#x20; <i>Building data solutions. Exploring AI. Learning by doing.</i>
+  <i>Building data solutions. Exploring AI. Learning by doing.</i>
 </p>
