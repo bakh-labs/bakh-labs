@@ -1,20 +1,6 @@
-👋 Hi, I'm Bakhtiyorjon
+## 👋 Hi, I'm Bakhtiyorjon
 
 Data Engineer | Big Data | Artificial Intelligence
-
-<p align="center">
-  <img src="assets/banner1.png.png" width="100%" alt="bakh-labs data engineering banner"/>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/b-mullajonov/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/bakh-labs">
-    <img src="https://img.shields.io/badge/GitHub-bakh--labs-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
----
 
 ## About Me
 
