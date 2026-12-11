@@ -3,7 +3,7 @@
 Data Engineer | Big Data | Artificial Intelligence
 
 <p align="center">
-  <img src="assets/banner1.png" width="100%" alt="bakh-labs data engineering banner"/>
+  <img src="assets/banner1png.png" width="100%" alt="bakh-labs data engineering banner"/>
 </p>
 
 <p align="center">
