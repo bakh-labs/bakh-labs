@@ -1,4 +1,4 @@
-bakh-labs | Data Engineering & AI
+## bakh-labs | Data Engineering & AI
 
 <p align="center">
   <img src="assets/banner.png" width="100%" alt="Data Engineering and AI banner"/>
